@@ -18,6 +18,6 @@ A: nvram 或者 uci 命令的父路径, 在某些系统中, 因为环境变量�
 
 ### Q: 设备名称都为 `< ? >`
 
-A: 获取设备名称的功能没有适配您的路由器系统, 或您的系统版本我没有做到适配完全, 可以在 [项目](https://github.com/Jimzjy/RouterController) 提 issue 告诉我, 我会尽可能的做适配.
+A: 获取设备名称的功能没有适配您的路由器系统, 或您的系统版本我没有做到适配完全, 可以在 [项目中提 issue ](https://github.com/Jimzjy/RouterController/issues) 告诉我, 我会尽可能的做适配.
 
 这只会影响到名称显示, 不会影响到其他功能.
